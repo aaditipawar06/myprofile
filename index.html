@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aaditi Pawar | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:50px;
+}
+
+header p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+nav{
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:18px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    text-decoration:none;
+    color:#2a5298;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ff6600;
+}
+
+section{
+    width:85%;
+    margin:auto;
+    padding:60px 0;
+}
+
+h2{
+    color:#2a5298;
+    margin-bottom:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin:20px 0;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.skill{
+    background:#2a5298;
+    color:white;
+    text-align:center;
+    padding:15px;
+    border-radius:10px;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.project:hover{
+    transform:translateY(-8px);
+}
+
+footer{
+    background:#1e3c72;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+button{
+    background:#ff6600;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+button:hover{
+    background:#ff4500;
+}
+
+@media(max-width:768px){
+
+header h1{
+    font-size:35px;
+}
+
+nav{
+    flex-wrap:wrap;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Aaditi Pawar</h1>
+
+<p>Electronics & Computer Science Student | Embedded Systems | Web Developer</p>
+
+<button onclick="location.href='#contact'">
+Contact Me
+</button>
+
+</header>
+
+<nav>
+
+<a href="#about">About</a>
+
+<a href="#education">Education</a>
+
+<a href="#skills">Skills</a>
+
+<a href="#projects">Projects</a>
+
+<a href="#achievements">Achievements</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="card">
+
+<p>
+Hello! I'm <b>Aaditi Pawar</b>, an Electronics & Computer Science Engineering student passionate about Embedded Systems, IoT, Robotics, and Web Development. I enjoy building innovative solutions using Arduino, ESP32, STM32, and modern web technologies.
+</p>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="card">
+
+<h3>B.E. Electronics & Computer Science</h3>
+
+<p>Thakur College of Engineering and Technology (TCET)</p>
+
+<p>Semester 1 SGPA: 8.95</p>
+
+<p>Semester 2 SGPA: 9.64</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">HTML</div>
+
+<div class="skill">CSS</div>
+
+<div class="skill">JavaScript</div>
+
+<div class="skill">Java</div>
+
+<div class="skill">Python</div>
+
+<div class="skill">C Programming</div>
+
+<div class="skill">Embedded C</div>
+
+<div class="skill">Arduino</div>
+
+<div class="skill">ESP32</div>
+
+<div class="skill">STM32</div>
+
+<div class="skill">IoT</div>
+
+<div class="skill">MySQL</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+
+<h3>RFID Attendance System</h3>
+
+<p>
+Built an attendance system using ESP32 and RFID RC522 with Google Sheets/Firebase integration.
+</p>
+
+</div>
+
+<div class="project">
+
+<h3>Smart Gesture-to-Speech Glove</h3>
+
+<p>
+Developing an embedded system that converts hand gestures into speech for communication assistance.
+</p>
+
+</div>
+
+<div class="project">
+
+<h3>Air Quality Monitoring System</h3>
+
+<p>
+IoT-based air quality monitoring using MQ135 sensor and real-time data visualization.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="achievements">
+
+<h2>Achievements</h2>
+
+<div class="card">
+
+<ul>
+
+<li>Director of Community Service - Rotaract Club of TCET</li>
+
+<li>Best Community Service Project Nominee</li>
+
+<li>Participated in e-Yantra Robotics Workshop (IIT Bombay)</li>
+
+<li>Participated in JP Morgan GenTech Hackathon</li>
+
+<li>Active in Embedded Systems & Robotics Projects</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="card">
+
+<p><b>Email:</b> yourmail@example.com</p>
+
+<p><b>Phone:</b> +91 XXXXX XXXXX</p>
+
+<p><b>LinkedIn:</b> linkedin.com/in/yourprofile</p>
+
+<p><b>GitHub:</b> github.com/yourusername</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Aaditi Pawar | Designed with ❤️ using HTML & CSS</p>
+
+</footer>
+
+</body>
+</html>
